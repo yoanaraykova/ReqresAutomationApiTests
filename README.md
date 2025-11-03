@@ -2,10 +2,10 @@
 
 ## 🧾 Description
 This project demonstrates my skills as an **Automation QA Specialist**, focusing on **API testing**.  
-The project uses the public [ReqRes API](https://reqres.in/) to practice testing of CRUD operations — **Create, Read, Update, Delete** — through automated scripts written in C# with RestSharp and NUnit.
+The project uses the public [Reqres API](https://reqres.in/) to practice testing of CRUD operations — **Create, Read, Delete** — through automated scripts written in C# with RestSharp and NUnit.
 
 The main goal of this project is to verify the correctness of API responses,  
-including **status codes**, **response times**, and **data validation**.
+including **status codes** and **data validation**.
 
 ---
 
